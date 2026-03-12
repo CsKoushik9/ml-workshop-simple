@@ -1,0 +1,8 @@
+python-pptx
+pandas
+numpy
+seaborn
+matplotlib
+scikit-learn
+sagemaker
+boto3
